@@ -2,7 +2,7 @@
 
 * To Install Simple PhotoSite in Ruby on Rails with use of SQLite database onto an Amazon EC2 instance via Docker
 * I have installed docker from the docker hub, than I realized that my system does not support Docker and I do not have any other option.
-* YOUTUBE URL: 
+* YOUTUBE URL: https://youtu.be/IXMuzhE5vZU
 
 **2) Demonstration of Application working**
 
@@ -33,8 +33,8 @@ Server is not creating have some problem with load data
 
 My device does not support Docker. so plan to do with AWS EC2 but at there are some problems of file load and gem installation. I tried to find solution but I could not solved it. And at the last moment I don't have choice to do my project in other devices.
 
-**4)Youtube URL: **
-this is my youtube video link: 
+******4)Youtube URL: ******
+this is my youtube video link: https://youtu.be/IXMuzhE5vZU
 
 **5) Special ISSUE 1 (what happens when an instance stops running)**
 We can export the EC2 instance to S3 bucket list by using Command Line Interface. Just we require a JSON file in which the information is getting stored to run the export command.
