@@ -27,6 +27,9 @@ It is not be working in my system.
 Server is not creating have some problem with load data
 ![Q1](https://user-images.githubusercontent.com/61183198/76011761-faf4b500-5ec9-11ea-9f38-e0a7b2f4ce56.png)
 
+![Q3](https://user-images.githubusercontent.com/61183198/76011877-26779f80-5eca-11ea-9cd4-92f00f79a9ba.png)
+
+
 
 
 
