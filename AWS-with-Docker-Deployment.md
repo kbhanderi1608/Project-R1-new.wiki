@@ -29,6 +29,21 @@ Server is not creating have some problem with load data
 
 ![Q3](https://user-images.githubusercontent.com/61183198/76011877-26779f80-5eca-11ea-9cd4-92f00f79a9ba.png)
 
+**3) Disscussion if anything is not working**
+
+My device does not support Docker. so plan to do with AWS EC2 but at there are some problems of file load and gem installation. I tried to find solution but I could not solved it. And at the last moment I don't have choice to do my project in other devices.
+
+**4)Youtube URL: **
+this is my youtube video link: 
+
+**5) Special ISSUE 1 (what happens when an instance stops running)**
+We can export the EC2 instance to S3 bucket list by using Command Line Interface. Just we require a JSON file in which the information is getting stored to run the export command.
+
+**6) Special ISSUE 2 (what happens when you reboot an instance and what can you do?)**
+There is one concept called Elastic IPs. We can allocate those IPs and assign it to an instance. After then that we need to update records to point to those elastic IPs.
+
+
+
 
 
 
