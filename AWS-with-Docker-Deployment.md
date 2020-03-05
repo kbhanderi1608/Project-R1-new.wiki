@@ -24,7 +24,10 @@ It is not be working in my system.
 ![Connect with ubuntu](https://user-images.githubusercontent.com/61183198/76011631-bec15480-5ec9-11ea-8ab9-ac5a553d4113.png)
 
 **Server creating**
-Server is not creating
+Server is not creating have some problem with load data
+![Q1](https://user-images.githubusercontent.com/61183198/76011761-faf4b500-5ec9-11ea-9f38-e0a7b2f4ce56.png)
+
+
 
 
 
