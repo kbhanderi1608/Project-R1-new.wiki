@@ -11,4 +11,7 @@
 
 
 **EC2 Instance**
+![EC2 instance](https://user-images.githubusercontent.com/61183198/76011156-f4b20900-5ec8-11ea-9b9e-ebaa0a0f381b.png)
+
+**Security Group**
 
