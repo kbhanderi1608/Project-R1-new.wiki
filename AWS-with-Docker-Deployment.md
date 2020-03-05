@@ -21,6 +21,11 @@ It is not be working in my system.
 ![docker pb](https://user-images.githubusercontent.com/61183198/76011486-83268a80-5ec9-11ea-9e32-856c497ddf82.png)
 
 **Connect to ubuntu in AWS**
+![Connect with ubuntu](https://user-images.githubusercontent.com/61183198/76011631-bec15480-5ec9-11ea-8ab9-ac5a553d4113.png)
+
+**Server creating**
+Server is not creating
+
 
 
  
